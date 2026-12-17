@@ -1,0 +1,2 @@
+$ python -m payment_terms.migrate
+Applied: 0001_init

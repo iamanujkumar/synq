@@ -1,0 +1,7 @@
+Server: Neon Postgres 18.7 (1a43115)
+Created disposable database migration_rehearsal
+Tables before: (none)
+First run applied: ['0001_init']
+Tables after: companies, credentials, documents, events, schema_migrations
+Second run applied: []
+Dropped disposable database migration_rehearsal

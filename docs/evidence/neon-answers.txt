@@ -1,0 +1,16 @@
+Kite Bearings     alder_operations  answered               30    terms-02 r1
+Kite Bearings     alder_finance     conflicting_evidence   None  terms-01 r3, terms-02 r1
+Kite Bearings     birch_operations  answered               90    terms-01 r1
+Kite Bearings     birch_finance     answered               90    terms-01 r1
+Wren Plastics     alder_operations  insufficient_evidence  None  
+Wren Plastics     alder_finance     answered               75    terms-05 r2
+Wren Plastics     birch_operations  insufficient_evidence  None  
+Wren Plastics     birch_finance     insufficient_evidence  None  
+Finch Metals      alder_operations  insufficient_evidence  None  
+Finch Metals      alder_finance     insufficient_evidence  None  
+Finch Metals      birch_operations  insufficient_evidence  None  
+Finch Metals      birch_finance     insufficient_evidence  None  
+Cedar Components  alder_operations  insufficient_evidence  None  
+Cedar Components  alder_finance     insufficient_evidence  None  
+Cedar Components  birch_operations  insufficient_evidence  None  
+Cedar Components  birch_finance     insufficient_evidence  None  

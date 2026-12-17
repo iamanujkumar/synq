@@ -1,0 +1,13 @@
+$ python scripts/replay.py   (app container -> Neon, pooled connection)
+  1  alder_feed  evt-001  201  applied
+  2  birch_feed  evt-001  201  applied
+  3  alder_feed  evt-002  201  applied
+  4  alder_feed  evt-003  200  stale
+  5  alder_feed  evt-002  200  retry
+  6  alder_feed  evt-004  200  duplicate_revision
+  7  alder_feed  evt-005  201  applied
+  8  alder_feed  evt-006  201  applied
+  9  alder_feed  evt-007  200  stale
+ 10  alder_feed  evt-008  201  applied
+ 11  alder_feed  evt-009  201  applied
+ 12  alder_feed  evt-010  409  revision_conflict

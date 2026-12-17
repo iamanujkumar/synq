@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payment-terms"
+version = "0.1.0"
+description = "Answers payment term questions from supplier documents, with evidence"
+requires-python = ">=3.12"
+# Exact versions are pinned in requirements.txt and requirements-dev.txt.
+dependencies = ["fastapi", "uvicorn", "psycopg[binary,pool]", "python-dotenv"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
