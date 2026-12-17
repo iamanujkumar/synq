@@ -1,0 +1,8 @@
+$ python scripts/smoke.py --url https://synq-95s5.onrender.com
+2026-12-17T14:24:39Z
+PASS  ready: ready
+PASS  reader cannot ingest: 403
+PASS  event stored: applied
+PASS  answer read back: 21
+PASS  withdrawn: applied
+PASS  answer gone: insufficient_evidence

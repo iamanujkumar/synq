@@ -5,6 +5,19 @@ Answers "What are the payment terms?" for a supplier, citing the exact line in t
 - [docs/DESIGN.md](docs/DESIGN.md): structure, transaction, edge cases and trade-offs
 - [docs/OPERATIONS.md](docs/OPERATIONS.md): release, rollback, diagnosis and known gaps
 
+## Live demo
+
+<https://synq-95s5.onrender.com>, a container on Render backed by Neon. Demo tokens are shared privately.
+
+```bash
+curl -s https://synq-95s5.onrender.com/readyz
+.venv/Scripts/python scripts/smoke.py --url https://synq-95s5.onrender.com --tokens demo.tokens.json
+```
+
+The free instance sleeps when idle, so the first request can be slow. If the demo is offline, the steps below run the same image locally.
+
+Recorded output is in [docs/evidence/](docs/evidence/): the migration rehearsal on a disposable Neon database, the first fixture replay into Neon, every reader's answers, and the live smoke check.
+
 ## Run locally
 
 Needs Docker and Python 3.12. Commands are for a POSIX shell such as Git Bash; on macOS or Linux use `.venv/bin/python`.
